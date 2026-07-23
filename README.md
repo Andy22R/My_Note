@@ -19,10 +19,17 @@ Aplikasi catatan sederhana berbasis Android yang dibuat menggunakan **Jetpack Co
 ## 📸 Screenshots
 *(Silakan tambahkan file screenshot Anda di folder `/screenshots` dan perbarui link di bawah ini)*
 
-| Home Screen | Tambah/Edit Catatan | Tentang Aplikasi |
-| :---: | :---: | :---: |
-| ![Home](<img width="250" alt="image" src="https://github.com/user-attachments/assets/87e2cfbd-87e0-4d71-b885-01c1b59f206c" />) | ![Add](<img width="250" alt="image" src="https://github.com/user-attachments/assets/795b1a4a-b8ad-4c9a-b907-3ec1ddaab178" />) | ![About](<img width="250" alt="image" src="https://github.com/user-attachments/assets/7c53f472-870d-4e03-b2e3-c0845781875c" />) |
+> Home Screen
+<p align="center"> <img width="250" alt="image" src="https://github.com/user-attachments/assets/55f7f37e-1519-45a2-87a2-520f81dc82f4" />
+ </p
+   
+> Tambah Dan Edit Catatan Serta Ganti Warna
+<p align="center"> <img width="250" alt="image" src="https://github.com/user-attachments/assets/1f8bf839-f85d-4f63-b10c-8fe70b1b5e9d" />
+ </p
 
+> About
+<p align="center"> <img width="250" alt="image" src="https://github.com/user-attachments/assets/11eded7b-8ba2-4b56-bdfa-9eed0170f6bc" />
+ </p
 ## 👨‍💻 Identitas Pengembang
 - **Nama**: Andy Rivaldi
 - **NIM**: 23083000140
