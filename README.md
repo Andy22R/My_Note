@@ -21,7 +21,8 @@ Aplikasi catatan sederhana berbasis Android yang dibuat menggunakan **Jetpack Co
 
 | Home Screen | Tambah/Edit Catatan | Tentang Aplikasi |
 | :---: | :---: | :---: |
-| ![Home](https://via.placeholder.com/200x400?text=Home+Screen) | ![Add](https://via.placeholder.com/200x400?text=Add+Note) | ![About](https://via.placeholder.com/200x400?text=About) |
+| ![Home](<img width="738" height="1600" alt="image" src="https://github.com/user-attachments/assets/87e2cfbd-87e0-4d71-b885-01c1b59f206c" />
+) | ![Add](https://via.placeholder.com/200x400?text=Add+Note) | ![About](https://via.placeholder.com/200x400?text=About) |
 
 ## 👨‍💻 Identitas Pengembang
 - **Nama**: Andy Rivaldi
